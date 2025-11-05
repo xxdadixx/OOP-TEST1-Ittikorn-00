@@ -1,0 +1,15 @@
+E:\Work\OOP\TEST1_BasicC#_00\TEST1_BasicC#_00\bin\Debug\net8.0\TEST1_BasicC#_00.exe
+E:\Work\OOP\TEST1_BasicC#_00\TEST1_BasicC#_00\bin\Debug\net8.0\TEST1_BasicC#_00.deps.json
+E:\Work\OOP\TEST1_BasicC#_00\TEST1_BasicC#_00\bin\Debug\net8.0\TEST1_BasicC#_00.runtimeconfig.json
+E:\Work\OOP\TEST1_BasicC#_00\TEST1_BasicC#_00\bin\Debug\net8.0\TEST1_BasicC#_00.dll
+E:\Work\OOP\TEST1_BasicC#_00\TEST1_BasicC#_00\bin\Debug\net8.0\TEST1_BasicC#_00.pdb
+E:\Work\OOP\TEST1_BasicC#_00\TEST1_BasicC#_00\obj\Debug\net8.0\TEST1_BasicC#_00.GeneratedMSBuildEditorConfig.editorconfig
+E:\Work\OOP\TEST1_BasicC#_00\TEST1_BasicC#_00\obj\Debug\net8.0\TEST1_BasicC#_00.AssemblyInfoInputs.cache
+E:\Work\OOP\TEST1_BasicC#_00\TEST1_BasicC#_00\obj\Debug\net8.0\TEST1_BasicC#_00.AssemblyInfo.cs
+E:\Work\OOP\TEST1_BasicC#_00\TEST1_BasicC#_00\obj\Debug\net8.0\TEST1_BasicC#_00.csproj.CoreCompileInputs.cache
+E:\Work\OOP\TEST1_BasicC#_00\TEST1_BasicC#_00\obj\Debug\net8.0\TEST1_BasicC#_00.sourcelink.json
+E:\Work\OOP\TEST1_BasicC#_00\TEST1_BasicC#_00\obj\Debug\net8.0\TEST1_BasicC#_00.dll
+E:\Work\OOP\TEST1_BasicC#_00\TEST1_BasicC#_00\obj\Debug\net8.0\refint\TEST1_BasicC#_00.dll
+E:\Work\OOP\TEST1_BasicC#_00\TEST1_BasicC#_00\obj\Debug\net8.0\TEST1_BasicC#_00.pdb
+E:\Work\OOP\TEST1_BasicC#_00\TEST1_BasicC#_00\obj\Debug\net8.0\TEST1_BasicC#_00.genruntimeconfig.cache
+E:\Work\OOP\TEST1_BasicC#_00\TEST1_BasicC#_00\obj\Debug\net8.0\ref\TEST1_BasicC#_00.dll
